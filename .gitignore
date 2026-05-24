@@ -1,0 +1,8 @@
+# PDF教材（含版权信息，100MB）
+*.pdf
+
+# Obsidian配置文件夹
+.obsidian/
+
+# Python脚本
+*.py
